@@ -1,0 +1,67 @@
+
+/* Initial settings */
+
+:root {
+    --bg-color: #F5F3FF;
+    --secondary-color: #DDD6FE;
+    --primary-color: #7C3AED;
+    --accent-color: #A78BFA;
+    --text-color: #312E81;
+    --white: #FFFFFF;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Body styling */
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, var(--bg-color), var(--secondary-color));
+    background-attachment: fixed;
+    color: var(--text-color);
+}
+
+/* Center the title and paragraph */
+
+h1, p {
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* Styling the two boxes */
+
+.box1, .box2 {
+    padding: 10px;
+    margin-top: 100px;
+    height: fit-content;
+    min-height: 100px;
+    background-color: var(--white);
+    display: block;
+    border: 2px solid var(--accent-color);
+    border-radius: 12px;
+    box-shadow: 0 0 25px rgba(124, 58, 237, 0.15);
+}
+
+/* Input styling */
+
+input {
+    height: 28px;
+    margin-right: 10px;
+}
+
+/* button styling */
+
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+
+.btn-primary:hover {
+    background-color: var(--secondary-color);
+    transform: translateY(-2px);
+}
