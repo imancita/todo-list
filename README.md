@@ -15,6 +15,10 @@ that helps users organize their daily tasks
 - CSS3
 - JavaScript
 - Bootstrap 5
+  
+## Live Demo
+You can try the application here:
+[View TODO List](https://imancita.github.io/todo-list/)
 
 ## How to Run
 1. Download or clone the repository
