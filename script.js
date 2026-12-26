@@ -33,10 +33,18 @@ function showTasks() {
 
         let li = document.createElement("li");
 
+// making the list turn grey when the user does a click on it  
+    li.addEventListener("click", function(){
+            li.style.color ="grey";
+            li.style.textDecoration = "line-through";
+        }
+    );
+
         li.textContent = tasks[i];
 
         list.appendChild(li);
 
         i++;
+
     }
 }
